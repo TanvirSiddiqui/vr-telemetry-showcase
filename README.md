@@ -2,7 +2,7 @@
 
 A VR lockout-tagout (LOTO) safety trainer for Meta Quest, with a real-time web dashboard that lets supervisors watch a trainee's session live from anywhere, and that keeps every event even when the headset's Wi-Fi drops.
 
-**▶ Demo (video):** [NxtTech Studio VR Telemetry Dashboard Demo](https://drive.google.com/file/d/1JUsQKWww5LtYI2zNXKpq4USbaTs633Le/view?usp=sharing)
+**▶ Demo (video):** [NxtTech Studio VR Telemetry Dashboard Demo](https://youtu.be/yZQAx_MkXK8)
 
 Built by **Md Tanvir Siddiqui** at [NxtTech Studio](https://nxttechstudio.com), covering architecture, Unity client, relay server and dashboard.
 
